@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A completed beginner JavaScript example for requesting and displaying public API data."
+    >
+    <title>Quote Request Lab — Complete</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#lab">Skip to the lab</a>
+
+    <main class="page-shell" id="lab">
+      <header class="intro">
+        <p class="eyebrow">Beginner JavaScript lab</p>
+        <h1>Build a reliable quote request</h1>
+        <p class="lede">
+          Follow a five-step data flow with a public API and make every
+          interface state visible.
+        </p>
+      </header>
+
+      <section class="workflow" aria-labelledby="workflow-heading">
+        <h2 id="workflow-heading">Request pipeline</h2>
+        <ol>
+          <li>Request</li>
+          <li>Validate</li>
+          <li>Parse</li>
+          <li>Select</li>
+          <li>Display</li>
+        </ol>
+      </section>
+
+      <section class="lab-card" aria-labelledby="quote-heading">
+        <div class="card-heading">
+          <div>
+            <p class="eyebrow">Live output</p>
+            <h2 id="quote-heading">Random quote</h2>
+          </div>
+          <button id="quote-button" type="button">Request a quote</button>
+        </div>
+
+        <figure class="quote-panel" aria-live="polite" aria-atomic="true">
+          <blockquote>
+            <p id="quote-text">Select the button to request public API data.</p>
+          </blockquote>
+          <figcaption id="quote-author"></figcaption>
+        </figure>
+
+        <p id="request-status" class="status" role="status">
+          Ready for a request.
+        </p>
+      </section>
+
+      <aside class="learning-note" aria-labelledby="learning-note-heading">
+        <h2 id="learning-note-heading">Review the result</h2>
+        <p>
+          Trace the code from the button event to the final DOM update. Which
+          step protects the interface when the API does not respond as expected?
+        </p>
+      </aside>
+    </main>
+  </body>
+</html>
+

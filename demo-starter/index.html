@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A beginner JavaScript exercise for requesting and displaying public API data."
+    >
+    <title>Quote Request Lab — Starter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#lab">Skip to the lab</a>
+
+    <main class="page-shell" id="lab">
+      <header class="intro">
+        <p class="eyebrow">Beginner JavaScript lab</p>
+        <h1>Build a reliable quote request</h1>
+        <p class="lede">
+          Complete a five-step data flow with a public API and explain each
+          decision you make.
+        </p>
+      </header>
+
+      <section class="workflow" aria-labelledby="workflow-heading">
+        <h2 id="workflow-heading">Request pipeline</h2>
+        <ol>
+          <li>Request</li>
+          <li>Validate</li>
+          <li>Parse</li>
+          <li>Select</li>
+          <li>Display</li>
+        </ol>
+      </section>
+
+      <section class="lab-card" aria-labelledby="quote-heading">
+        <div class="card-heading">
+          <div>
+            <p class="eyebrow">Live output</p>
+            <h2 id="quote-heading">Random quote</h2>
+          </div>
+          <button id="quote-button" type="button">Request a quote</button>
+        </div>
+
+        <figure class="quote-panel" aria-live="polite" aria-atomic="true">
+          <blockquote>
+            <p id="quote-text">
+              Your result will appear here after you complete the request pipeline.
+            </p>
+          </blockquote>
+          <figcaption id="quote-author"></figcaption>
+        </figure>
+
+        <p id="request-status" class="status" role="status">
+          Starter code is ready.
+        </p>
+      </section>
+
+      <aside class="learning-note" aria-labelledby="learning-note-heading">
+        <h2 id="learning-note-heading">Before asking AI</h2>
+        <p>
+          Open the endpoint, inspect its JSON, and decide which fields the page
+          actually needs. Then ask for help with one step at a time.
+        </p>
+      </aside>
+    </main>
+  </body>
+</html>
+

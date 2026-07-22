@@ -1,2 +1,4 @@
-demo-starter/style.css linguist-vendored=true
-demo-complete/style.css linguist-vendored=true
+demo-starter/index.html linguist-detectable=false
+demo-starter/style.css linguist-detectable=false
+demo-complete/index.html linguist-detectable=false
+demo-complete/style.css linguist-detectable=false
